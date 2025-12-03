@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp / logs
+logs/
+temp/
+*.log
+
+# Isaac Sim cache
+**/kit_cache/
+**/ov_cache/
+**/.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Checkpoints / large binaries
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.npz
+*.npy
+
+isaac_sim/urdf/configuration/*.usd

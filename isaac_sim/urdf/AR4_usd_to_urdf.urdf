@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot name="AR4 Main DH.SLDASM">
+  <joint name="Joint1" type="revolute">
+    <origin xyz="0. 0. 0.0862" rpy="3.1415927 0. 3.1415927"/>
+    <parent link="base_link"/>
+    <child link="Link1"/>
+    <axis xyz="0. 0. 1."/>
+    <limit lower="-2.9670997" upper="2.9670997" effort="340282346638528859811704183484516925440." velocity="5939047335254987724700441203225657344."/>
+  </joint>
+  <joint name="Joint2" type="revolute">
+    <origin xyz="-0.06419 0. -0.08387" rpy="1.5707927 0. -3.1415927"/>
+    <parent link="Link1"/>
+    <child link="Link2"/>
+    <axis xyz="0. 0. 1."/>
+    <limit lower="-0.73304" upper="1.5707999" effort="340282346638528859811704183484516925440." velocity="5939047335254987724700441203225657344."/>
+  </joint>
+  <joint name="Joint3" type="revolute">
+    <origin xyz="0. -0.30501 0.05271" rpy="-0.0000072 0.0000001 -1.5707927"/>
+    <parent link="Link2"/>
+    <child link="Link3"/>
+    <axis xyz="0. 0. 1."/>
+    <limit lower="-1.553343" upper="0.9075709" effort="340282346638528859811704183484516925440." velocity="5939047335254987724700441203225657344."/>
+  </joint>
+  <joint name="Joint4" type="revolute">
+    <origin xyz="0. 0.07589 -0.0527 " rpy="-3.1415925 -0. -1.5708 "/>
+    <parent link="Link3"/>
+    <child link="Link4"/>
+    <axis xyz="1. 0. 0."/>
+    <limit lower="-2.8797898" upper="2.8797898" effort="340282346638528859811704183484516925440." velocity="5939047335254987724700441203225657344."/>
+  </joint>
+  <joint name="Joint5" type="revolute">
+    <origin xyz="-0.147 0. 0.04486" rpy="-0.0000072 -0. 0. "/>
+    <parent link="Link4"/>
+    <child link="Link5"/>
+    <axis xyz="0. 0. 1."/>
+    <limit lower="-1.8325998" upper="1.8325998" effort="340282346638528859811704183484516925440." velocity="5939047335254987724700441203225657344."/>
+  </joint>
+  <joint name="Joint6" type="revolute">
+    <origin xyz="-0.041 -0. -0.0433" rpy="0.0000073 0. 3.1415927"/>
+    <parent link="Link5"/>
+    <child link="Link6"/>
+    <axis xyz="1. 0. 0."/>
+    <limit lower="-2.7052598" upper="2.7052598" effort="340282346638528859811704183484516925440." velocity="5939047335254987724700441203225657344."/>
+  </joint>
+  <joint name="fixed_effector" type="fixed">
+    <origin xyz="-0. -0. -0." rpy="0. 1.5707963 0. "/>
+    <parent link="Link6"/>
+    <child link="end_effector"/>
+  </joint>
+  <!-- <joint name="root_joint" type="fixed">
+    <origin xyz="0. 0. 0." rpy="0. 0. 0."/>
+    <parent link="AR4_Main_DH_SLDASM"/>
+    <child link="base_link"/>
+  </joint> -->
+  <!-- <link name="AR4_Main_DH_SLDASM"/> -->
+  <link name="Link1">
+    <inertial>
+      <origin xyz="0.0370244 -0.0088959 0.0284187" rpy="0. 0. 0."/>
+      <mass value="1.9632624"/>
+      <inertia ixx="0.0019623" ixy="0.0000118" ixz="-0.0000897" iyy="0.0019561" iyz="0.0000056" izz="0.0019076"/>
+    </inertial>
+    <visual>
+      <origin xyz="0. 0. 0." rpy="3.1415927 0. 3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link1_visuals_Link1_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <visual>
+      <origin xyz="0. 0. 0." rpy="3.1415927 0. 3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link1_collisions_Link1_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0. 0. 0." rpy="3.1415927 0. 3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link1_collisions_Link1_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Link2">
+    <inertial>
+      <origin xyz="-0.001093 -0.1324942 0.049884 " rpy="0. 0. 0."/>
+      <mass value="1.275987"/>
+      <inertia ixx="0.0078079" ixy="-0.0000005" ixz="0.000002" iyy="0.0004977" iyz="0.0000002" izz="0.0081412"/>
+    </inertial>
+    <visual>
+      <origin xyz="0. 0. 0." rpy="0.0000001 0. 0. "/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link2_visuals_Link2_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <visual>
+      <origin xyz="0. 0. 0." rpy="0.0000001 0. 0. "/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link2_collisions_Link2_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0. 0. 0." rpy="0.0000001 0. 0. "/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link2_collisions_Link2_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Link3">
+    <inertial>
+      <origin xyz="0.0151713 0.0039767 0.0397867" rpy="0. 0. 0."/>
+      <mass value="0.4576261"/>
+      <inertia ixx="0.0001605" ixy="-0.0000014" ixz="0.0000003" iyy="0.0001301" iyz="0.0000061" izz="0.0001494"/>
+    </inertial>
+    <visual>
+      <origin xyz="0. 0. 0." rpy="-3.1415927 0.0000001 -3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link3_visuals_Link3_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <visual>
+      <origin xyz="0. 0. 0." rpy="-3.1415927 0.0000001 -3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link3_collisions_Link3_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0. 0. 0." rpy="-3.1415927 0.0000001 -3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link3_collisions_Link3_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Link4">
+    <inertial>
+      <origin xyz="0.0167648 0.0003913 -0.0012945" rpy="0. 0. 0."/>
+      <mass value="0.9139755"/>
+      <inertia ixx="0.0002913" ixy="0.0000181" ixz="-0.0000073" iyy="0.0013159" iyz="0.000005" izz="0.0014429"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0. 0. -0." rpy="-0. 0. -3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link4_visuals_Link4_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <visual>
+      <origin xyz="-0. 0. -0." rpy="-0. 0. -3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link4_collisions_Link4_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0. 0. -0." rpy="-0. 0. -3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link4_collisions_Link4_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Link5">
+    <inertial>
+      <origin xyz="-0.0083052 -0.0002729 0.0495151" rpy="0. 0. 0."/>
+      <mass value="0.2012939"/>
+      <inertia ixx="0.0000561" ixy="-0." ixz="-0.0000004" iyy="0.0000524" iyz="0." izz="0.0000495"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0. -0. -0." rpy="-3.1415925 0. 3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link5_visuals_Link5_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <visual>
+      <origin xyz="-0. -0. -0." rpy="-3.1415925 0. 3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link5_collisions_Link5_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0. -0. -0." rpy="-3.1415925 0. 3.1415927"/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link5_collisions_Link5_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="Link6">
+    <inertial>
+      <origin xyz="-0.0074382 -0.0004668 0.0000194" rpy="0. 0. 0."/>
+      <mass value="0.0391146"/>
+      <inertia ixx="0.0000068" ixy="-0." ixz="0." iyy="0.0000048" iyz="0." izz="0.000004"/>
+    </inertial>
+    <visual>
+      <origin xyz="-0. -0. -0." rpy="-0.0000001 0. 0. "/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link6_visuals_Link6_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <visual>
+      <origin xyz="-0. -0. -0." rpy="-0.0000001 0. 0. "/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link6_collisions_Link6_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0. -0. -0." rpy="-0.0000001 0. 0. "/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_Link6_collisions_Link6_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.1032004 -0.0000428 0.0450157" rpy="0. 0. 0."/>
+      <mass value="3.1477938"/>
+      <inertia ixx="0.0039553" ixy="-0.0000088" ixz="0.000283" iyy="0.0087512" iyz="0.0000015" izz="0.0117194"/>
+    </inertial>
+    <visual>
+      <origin xyz="0. 0. 0." rpy="0. 0. 0."/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_base_link_visuals_base_link_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <visual>
+      <origin xyz="0. 0. 0." rpy="0. 0. 0."/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_base_link_collisions_base_link_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0. 0. 0." rpy="0. 0. 0."/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_base_link_collisions_base_link_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </collision>
+  </link>
+  <link name="end_effector">
+    <inertial>
+      <origin xyz="0.017638 -0.0000199 0.0000259" rpy="0. 0. 0."/>
+      <mass value="0.041389"/>
+      <inertia ixx="0.0000059" ixy="-0." ixz="0." iyy="0.0000051" iyz="0." izz="0.0000033"/>
+    </inertial>
+    <visual>
+      <origin xyz="0. 0. 0." rpy="0. -1.5707964 0. "/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_end_effector_visuals_end_effector_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <visual>
+      <origin xyz="0. 0. 0." rpy="0. -1.5707964 0. "/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_end_effector_collisions_end_effector_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0. 0. 0." rpy="0. -1.5707964 0. "/>
+      <geometry>
+        <mesh filename="file://C:/Users/juwon/Documents/Robotics/TCD Research/Annin package/AR4 URDF JUWON DH2/AR4 Main DH.SLDASM/urdf/AR4 Main DH.SLDASM/meshes/AR4_Main_DH_SLDASM_end_effector_collisions_end_effector_node_STL_BINARY__mesh.obj" scale="1. 1. 1."/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

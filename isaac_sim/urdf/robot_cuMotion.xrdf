@@ -1,0 +1,154 @@
+format: "xrdf"
+
+format_version: 1.0
+
+default_joint_positions: 
+  Joint1: -1e-04
+  Joint2: -0.0002
+  Joint3: 0.0002
+  Joint4: 0.0
+  Joint5: -1e-04
+  Joint6: 0.0
+
+cspace: 
+  joint_names: 
+    - "Joint1"
+    - "Joint2"
+    - "Joint3"
+    - "Joint4"
+    - "Joint5"
+    - "Joint6"
+  acceleration_limits: [10, 10, 10, 10, 10, 10]
+  jerk_limits: [10000, 10000, 10000, 10000, 10000, 10000]
+
+collision: 
+  geometry: "auto_generated_collision_sphere_group"
+
+self_collision: 
+  geometry: "auto_generated_collision_sphere_group"
+  ignore: 
+    base_link: 
+      - "Link1"
+    Link1: 
+      - "Link2"
+    Link2: 
+      - "Link3"
+    Link3: 
+      - "Link4"
+    Link4: 
+      - "Link5"
+    Link5: 
+      - "Link6"
+    Link6: 
+      - "end_effector"
+
+geometry: 
+  auto_generated_collision_sphere_group: 
+    spheres: 
+      base_link: 
+        - center: [-0.125, 0.006, 0.064]
+          radius: 0.064
+        - center: [-0.133, 0.008, 0.096]
+          radius: 0.0632
+        - center: [-0.219, -0.057, 0.023]
+          radius: 0.06
+      Link1: 
+        - center: [0.037, 0.029, 0.043]
+          radius: 0.0277
+        - center: [0.071, -0.099, 0.091]
+          radius: 0.0271
+        - center: [0.073, 0.034, 0.034]
+          radius: 0.0265
+        - center: [0.063, -0.063, 0.1]
+          radius: 0.024
+      Link5: 
+        - center: [0.003, -0.001, 0.043]
+          radius: 0.0362
+        - center: [-0.042, -0.002, 0.043]
+          radius: 0.0318
+      Link6: 
+        - center: [-0.011, 0.006, -0.008]
+          radius: 0.0238
+      Link4: 
+        - center: [-0.136, -0.005, 0.007]
+          radius: 0.0371
+        - center: [-0.14, 0.002, -0.007]
+          radius: 0.035
+        - center: [0.104, 0.004, -0.026]
+          radius: 0.0249
+        - center: [0.124, -0.018, -0.026]
+          radius: 0.0249
+        - center: [0.085, -0.002, -0.026]
+          radius: 0.0249
+        - center: [0.043, -0.015, -0.028]
+          radius: 0.0249
+        - center: [-0.136, 0.014, 0.012]
+          radius: 0.0259
+        - center: [0.096, -0.019, -0.026]
+          radius: 0.0249
+        - center: [0.11, 0.019, -0.026]
+          radius: 0.0239
+        - center: [0.12, -0.003, -0.026]
+          radius: 0.0249
+      Link3: 
+        - center: [0.057, -0.02, 0.051]
+          radius: 0.0271
+        - center: [0.06, 0.011, 0.05]
+          radius: 0.0239
+        - center: [0.063, -0.04, 0.046]
+          radius: 0.0223
+        - center: [0.058, -0.014, 0.052]
+          radius: 0.0271
+        - center: [0.053, -0.042, 0.057]
+          radius: 0.0214
+      Link2: 
+        - center: [0.003, -0.072, 0.014]
+          radius: 0.0219
+        - center: [0.007, -0.073, -0.042]
+          radius: 0.0193
+        - center: [0.004, -0.081, -0.022]
+          radius: 0.0193
+        - center: [-0.009, -0.083, -0.043]
+          radius: 0.018
+        - center: [-0.011, -0.062, -0.023]
+          radius: 0.0154
+        - center: [-0.01, -0.081, 0.034]
+          radius: 0.0154
+        - center: [-0.008, -0.065, 0.036]
+          radius: 0.0154
+        - center: [0.007, -0.174, 0.058]
+          radius: 0.0128
+        - center: [-0.015, -0.25, 0.058]
+          radius: 0.0128
+        - center: [0.019, -0.032, 0.058]
+          radius: 0.0128
+        - center: [-0.008, -0.15, 0.058]
+          radius: 0.0128
+        - center: [0.021, -0.211, 0.058]
+          radius: 0.0128
+        - center: [-0.002, -0.198, 0.058]
+          radius: 0.0128
+        - center: [-0.016, -0.115, 0.058]
+          radius: 0.0128
+        - center: [-0.001, 0.03, 0.058]
+          radius: 0.0128
+        - center: [0.024, -0.24, 0.058]
+          radius: 0.0128
+        - center: [0.021, -0.114, 0.058]
+          radius: 0.0128
+        - center: [-0.017, -0.173, 0.058]
+          radius: 0.0128
+        - center: [0.019, -0.266, 0.058]
+          radius: 0.0128
+        - center: [0.024, -0.284, 0.058]
+          radius: 0.0128
+        - center: [0.019, -0.193, 0.052]
+          radius: 0.014
+        - center: [0.016, -0.173, 0.046]
+          radius: 0.0153
+        - center: [0.014, -0.151, 0.039]
+          radius: 0.0168
+        - center: [0.01, -0.127, 0.031]
+          radius: 0.0183
+        - center: [0.007, -0.1, 0.023]
+          radius: 0.0201
